@@ -1,4 +1,4 @@
-If you do not follow this settings, you would see like this.
+# If you do not follow this settings, you would see like this.
 ```sh
 0 of 1 instances running, 1 starting
 0 of 1 instances running, 1 starting
@@ -14,6 +14,8 @@ If you do not follow this settings, you would see like this.
 FAILED
 Start app timeout
 ```
+
+# setup
 
 ### setup manifest.yml
 If you're app name is shamanKing_bot_v0.0.1, you must write same name in manifest.yml.
