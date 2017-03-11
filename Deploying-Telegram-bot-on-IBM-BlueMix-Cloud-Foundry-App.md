@@ -1,4 +1,4 @@
-If you didn't setup like this, you would see this one
+If you do not follow this settings, you would see like this.
 ```sh
 0 of 1 instances running, 1 starting
 0 of 1 instances running, 1 starting
