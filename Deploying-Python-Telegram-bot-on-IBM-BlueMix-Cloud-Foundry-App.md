@@ -37,10 +37,12 @@ applications:
 
 Another option when deploying
 reference: https://docs.cloudfoundry.org/devguide/deploy-apps/manifest.html#no-route
+reference: https://console.ng.bluemix.net/docs/manageapps/depapps.html#deployingapps
 ```sh
 cf set-health-check shamanKing_bot_v0.0.1 none
 cf push --no-route
 ```
+
 ### setup Procfile
 Procfile is for run.
 ```sh
